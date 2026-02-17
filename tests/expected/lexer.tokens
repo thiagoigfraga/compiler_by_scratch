@@ -1,0 +1,17 @@
+1:1 KEYWORD  int
+1:5 IDENT    main
+1:9 PUNCT    (
+1:10 PUNCT    )
+1:12 PUNCT    {
+2:3 KEYWORD  int
+2:7 IDENT    answer
+2:14 PUNCT    =
+2:16 NUM      42           value=42
+2:18 PUNCT    ;
+3:3 KEYWORD  return
+3:10 IDENT    answer
+3:17 PUNCT    +
+3:19 NUM      8            value=8
+3:20 PUNCT    ;
+4:1 PUNCT    }
+5:1 EOF      <eof>
